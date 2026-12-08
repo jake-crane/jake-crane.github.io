@@ -479,7 +479,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .project-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .project-links { flex-wrap: wrap; align-items: baseline; }
-.project-note { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 
 /* An odd last card spans the full row instead of leaving a gap */
 .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
